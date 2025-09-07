@@ -1,0 +1,14 @@
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
+*.cache
+*.tmp
+*.swp
+*.exe
+*.dll
+venv/
+node_modules/
+*.env
